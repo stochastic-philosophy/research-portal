@@ -1,14 +1,16 @@
 # STOCHASTIC PHILOSOPHY — Research Portal
 
 ## Projektit / Projects
-### Kvanttigravitaatio — Holonomia ja 4D Regge -lasku (`qg-holonomy`)
-- Sivusto: https://stochastic-philosophy.github.io/qg-holonomy/
+### Kvanttigravitaatio — Holonomia ja 4D Regge -lasku / Quantum Gravity — Holonomy and 4D Regge Calculus (`qg-holonomy`)
+- Sivusto (FI): https://stochastic-philosophy.github.io/qg-holonomy/
+- Website (EN): https://stochastic-philosophy.github.io/qg-holonomy/en/
 - Käynnistysmuisti: https://stochastic-philosophy.github.io/qg-holonomy/memory/CURRENT_STATE.md
 - Hakemisto: https://stochastic-philosophy.github.io/qg-holonomy/llms.txt
 - Tilastot: 64 vuoroa, 15 lähdettä, 17 Colab-työkirjaa
 
-### Aritmeettinen tensorigeometria Minkowskin metriikassa (`atg-minkowski`)
-- Sivusto: https://stochastic-philosophy.github.io/atg-minkowski/
+### Aritmeettinen tensorigeometria Minkowskin metriikassa / Arithmetic Tensor Geometry in Minkowski Metric (`atg-minkowski`)
+- Sivusto (FI): https://stochastic-philosophy.github.io/atg-minkowski/
+- Website (EN): https://stochastic-philosophy.github.io/atg-minkowski/en/
 - Käynnistysmuisti: https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
 - Hakemisto: https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
 - Tilastot: 52 vuoroa, 1160 lähdettä, 0 Colab-työkirjaa

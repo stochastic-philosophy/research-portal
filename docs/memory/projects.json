@@ -67,7 +67,8 @@
         "entries": 64,
         "notebooks": 17,
         "sources": 15
-      }
+      },
+      "en_pages_url": "https://stochastic-philosophy.github.io/qg-holonomy/en/"
     },
     {
       "id": "atg-minkowski",
@@ -128,7 +129,8 @@
         "entries": 52,
         "notebooks": 0,
         "sources": 1160
-      }
+      },
+      "en_pages_url": "https://stochastic-philosophy.github.io/atg-minkowski/en/"
     }
   ]
 }
