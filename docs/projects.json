@@ -1,0 +1,134 @@
+{
+  "portal": {
+    "brand_title": "STOCHASTIC PHILOSOPHY",
+    "brand_subtitle_fi": "TUTKIMUSPORTAALI",
+    "brand_subtitle_en": "RESEARCH PORTAL",
+    "author": "Lauri Arvilommi",
+    "github_user": "stochastic-philosophy",
+    "repo_name": "research-portal"
+  },
+  "projects": [
+    {
+      "id": "qg-holonomy",
+      "repo": "qg-holonomy",
+      "accent": "#38bdf8",
+      "pages_url": "https://stochastic-philosophy.github.io/qg-holonomy/",
+      "github_url": "https://github.com/stochastic-philosophy/qg-holonomy",
+      "index_json_url": "https://stochastic-philosophy.github.io/qg-holonomy/memory/index.json",
+      "tree_url": "https://stochastic-philosophy.github.io/qg-holonomy/tree.html",
+      "current_state_url": "https://stochastic-philosophy.github.io/qg-holonomy/memory/CURRENT_STATE.md",
+      "llms_txt_url": "https://stochastic-philosophy.github.io/qg-holonomy/llms.txt",
+      "sources_url": "https://stochastic-philosophy.github.io/qg-holonomy/sources.html",
+      "status": {
+        "fi": "Aktiivinen · 4D Regge & S⁴-verifiointi",
+        "en": "Active · 4D Regge & S⁴ verification"
+      },
+      "title": {
+        "fi": "Kvanttigravitaatio — Holonomia ja 4D Regge -lasku",
+        "en": "Quantum Gravity — Holonomy and 4D Regge Calculus"
+      },
+      "subtitle": {
+        "fi": "Holonomia → kaarevuus → suljettu 4-kompleksi ja 21D-itsesimilaarisuus",
+        "en": "Holonomy → curvature → closed 4-complex and 21D self-similarity"
+      },
+      "summary": {
+        "fi": "Iteratiivinen, tekoälyavusteinen (DeepSeek + Gemini) ja Google Colabissa numeerisesti verifioitu tutkimusarkisto. Lähtökohtana on Penrosen ajatus \"gravitize quantum mechanics\" ja kysymys siitä, kuinka pitkälle kvanttisysteemien välinen geometrinen vaihe (holonomia) kantaa kohti yleisen suhteellisuusteorian kaarevuutta.",
+        "en": "An iterative, AI-assisted (DeepSeek + Gemini) research log numerically verified in Google Colab. Motivated by Penrose's idea to \"gravitize quantum mechanics\", it investigates how far geometric phase (holonomy) between quantum systems carries toward the curvature of general relativity."
+      },
+      "highlights": {
+        "fi": [
+          "Siirtymä 3–4 kubitin holonomia-toymalleista paikalliseen gauge-rakenteeseen (ℤ₂ → 2+1D ISO(2,1) Chern–Simons) ja 3+1D Regge -laskuun.",
+          "Eksakti S⁴-topologiaverifiointi suljetulle 14 simplikaation 4-kompleksille (Betti-luvut [1,0,0,0,1], χ = 2) sekä 8/40 eksaktisti flat-kolmion kartoitus Colabissa.",
+          "21D-optimoinnin globaali minimi (kiinteä 4-tilavuus V₄, Hessian-indeksi 0) ja täydellinen 4D-itsesimilaarisuus viiden numeron tarkkuudella."
+        ],
+        "en": [
+          "Progression from 3–4 qubit holonomy toy models to local gauge theory (ℤ₂ → 2+1D ISO(2,1) Chern–Simons) and 3+1D Regge calculus.",
+          "Exact S⁴ topology verification for a closed 14-simplex 4-complex (Betti numbers [1,0,0,0,1], χ = 2) and Colab verification of 8/40 flat triangles.",
+          "Unique 21D global minimum under fixed 4-volume V₄ (Hessian index 0) recovering exact 4D self-similarity to five significant digits."
+        ]
+      },
+      "tags": {
+        "fi": [
+          "Kvanttigravitaatio",
+          "Holonomia",
+          "4D Regge -lasku",
+          "S⁴-topologia",
+          "Colab"
+        ],
+        "en": [
+          "Quantum Gravity",
+          "Holonomy",
+          "4D Regge Calculus",
+          "S⁴ Topology",
+          "Colab"
+        ]
+      },
+      "fallback_stats": {
+        "entries": 64,
+        "notebooks": 17,
+        "sources": 15
+      }
+    },
+    {
+      "id": "atg-minkowski",
+      "repo": "atg-minkowski",
+      "accent": "#34d399",
+      "pages_url": "https://stochastic-philosophy.github.io/atg-minkowski/",
+      "github_url": "https://github.com/stochastic-philosophy/atg-minkowski",
+      "index_json_url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json",
+      "tree_url": "https://stochastic-philosophy.github.io/atg-minkowski/tree.html",
+      "current_state_url": "https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md",
+      "llms_txt_url": "https://stochastic-philosophy.github.io/atg-minkowski/llms.txt",
+      "sources_url": "https://stochastic-philosophy.github.io/atg-minkowski/sources.html",
+      "status": {
+        "fi": "Aktiivinen · Hyperbolinen preflat-teoria",
+        "en": "Active · Hyperbolic preflat theory"
+      },
+      "title": {
+        "fi": "Aritmeettinen tensorigeometria Minkowskin metriikassa",
+        "en": "Arithmetic Tensor Geometry in Minkowski Metric"
+      },
+      "subtitle": {
+        "fi": "Indefiniitti metriikka → hyperbolinen Crofton-leveys → heikko subadditiivisuus ja preflat-teoria",
+        "en": "Indefinite metric → hyperbolic Crofton width → weak subadditivity and preflat theory"
+      },
+      "summary": {
+        "fi": "Tutkiva työmuisti, jossa selvitetään euklidisen aritmeettisen tensorigeometrian (ATG) yleistettävyyttä indefiniittiin Minkowskin signatuuriin. Kurssinmuutosten ja auditointien kautta työ on tarkentunut hyperbolisen Crofton-leveyden preflat-spektriteoriaan, kolmen alueen luokitteluun ja eksaktiin binäärientropiavakioon κ.",
+        "en": "An exploratory research log investigating whether Euclidean Arithmetic Tensor Geometry (ATG) generalizes to indefinite Minkowski signature. Through iterative course corrections and audits, the work has crystallized around hyperbolic Crofton-width preflat theory, a three-regime classification, and an exact binary-entropy constant κ."
+      },
+      "highlights": {
+        "fi": [
+          "Suoran pseudo-euklidisen korvauksen ja parien summan kumoutuminen sekä kurssinkorjaus hyperboliseen Crofton-leveyteen (Liouville–Santaló-mitta, Lean 4).",
+          "Minimimallien (M0–M3) eksplisiittinen auditointi, Coxeter-sillan esteiden (L1) dokumentointi ja kolmen alueen luokittelu (erilliset, ikkunoitu rikkoutuminen, sisältyminen).",
+          "Muodosta riippumaton yleinen preflat-teoreema M0 (+ w log 2) sekä eksakti skaalauslaki C_min(Q) = κ Q^(s−1), missä κ = 2^(−H₂(a))."
+        ],
+        "en": [
+          "Refutation of naive pseudo-Euclidean replacement and pairwise-sum candidates, pivoting to hyperbolic Crofton width (Liouville–Santaló measure, Lean 4).",
+          "Explicit audit of minimal models (M0–M3), documentation of Coxeter-bridge obstructions (L1), and a three-regime classification (disjoint, windowed violation, containment).",
+          "Shape-independent general preflat theorem M0 (+ w log 2) paired with the exact scaling law C_min(Q) = κ Q^(s−1), where κ = 2^(−H₂(a))."
+        ]
+      },
+      "tags": {
+        "fi": [
+          "Tensorigeometria",
+          "Minkowskin metriikka",
+          "Hyperbolinen Crofton",
+          "Preflat-teoria",
+          "Lean 4"
+        ],
+        "en": [
+          "Tensor Geometry",
+          "Minkowski Metric",
+          "Hyperbolic Crofton",
+          "Preflat Theory",
+          "Lean 4"
+        ]
+      },
+      "fallback_stats": {
+        "entries": 52,
+        "notebooks": 0,
+        "sources": 1160
+      }
+    }
+  ]
+}

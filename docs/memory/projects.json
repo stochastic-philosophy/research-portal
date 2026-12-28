@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-12-26T01:11:55.199444+00:00",
-  "portal_url": "https://stochastic-philosophy.github.io/research-portal/",
-  "github_url": "https://github.com/stochastic-philosophy/research-portal",
+  "portal": {
+    "brand_title": "STOCHASTIC PHILOSOPHY",
+    "brand_subtitle_fi": "TUTKIMUSPORTAALI",
+    "brand_subtitle_en": "RESEARCH PORTAL",
+    "author": "Lauri Arvilommi",
+    "github_user": "stochastic-philosophy",
+    "repo_name": "research-portal"
+  },
   "projects": [
     {
       "id": "qg-holonomy",
@@ -13,7 +18,7 @@
       "tree_url": "https://stochastic-philosophy.github.io/qg-holonomy/tree.html",
       "current_state_url": "https://stochastic-philosophy.github.io/qg-holonomy/memory/CURRENT_STATE.md",
       "llms_txt_url": "https://stochastic-philosophy.github.io/qg-holonomy/llms.txt",
-      "sources_url": "",
+      "sources_url": "https://stochastic-philosophy.github.io/qg-holonomy/sources.html",
       "status": {
         "fi": "Aktiivinen · 4D Regge & S⁴-verifiointi",
         "en": "Active · 4D Regge & S⁴ verification"
@@ -59,16 +64,9 @@
         ]
       },
       "fallback_stats": {
-        "entries": 81,
+        "entries": 64,
         "notebooks": 17,
-        "sources": 0
-      },
-      "stats": {
-        "entries": 81,
-        "notebooks": 17,
-        "sources": 0,
-        "updated_at": "2026-12-25",
-        "live": true
+        "sources": 15
       }
     },
     {
@@ -129,14 +127,7 @@
       "fallback_stats": {
         "entries": 52,
         "notebooks": 0,
-        "sources": 150
-      },
-      "stats": {
-        "entries": 52,
-        "notebooks": 0,
-        "sources": 1126,
-        "updated_at": "2026-12-26",
-        "live": true
+        "sources": 1160
       }
     }
   ]
