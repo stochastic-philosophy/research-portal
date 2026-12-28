@@ -1,31 +1,14 @@
-# Stochastic Philosophy — Research Portal (AI-Assisted Physics & Mathematics)
+# STOCHASTIC PHILOSOPHY — Research Portal
 
-Central bilingual landing page and machine-readable entry point for independent
-exploratory research archives maintained by Lauri Arvilommi.
-Portal: https://stochastic-philosophy.github.io/research-portal/
-Portal metadata (JSON): https://stochastic-philosophy.github.io/research-portal/memory/projects.json
+## Projektit / Projects
+### Kvanttigravitaatio — Holonomia ja 4D Regge -lasku (`qg-holonomy`)
+- Sivusto: https://stochastic-philosophy.github.io/qg-holonomy/
+- Käynnistysmuisti: https://stochastic-philosophy.github.io/qg-holonomy/memory/CURRENT_STATE.md
+- Hakemisto: https://stochastic-philosophy.github.io/qg-holonomy/llms.txt
+- Tilastot: 64 vuoroa, 15 lähdettä, 17 Colab-työkirjaa
 
-## Active Research Projects
-
-### Quantum Gravity — Holonomy and 4D Regge Calculus / Kvanttigravitaatio — Holonomia ja 4D Regge -lasku (`qg-holonomy`)
-- Pages archive: https://stochastic-philosophy.github.io/qg-holonomy/
-- GitHub repository: https://github.com/stochastic-philosophy/qg-holonomy
-- Current state: https://stochastic-philosophy.github.io/qg-holonomy/memory/CURRENT_STATE.md
-- Decision tree: https://stochastic-philosophy.github.io/qg-holonomy/tree.html
-- LLM index (llms.txt): https://stochastic-philosophy.github.io/qg-holonomy/llms.txt
-- Machine index (JSON): https://stochastic-philosophy.github.io/qg-holonomy/memory/index.json
-- Stats: 81 entries, 17 notebooks, 0 unique web sources
-
-### Arithmetic Tensor Geometry in Minkowski Metric / Aritmeettinen tensorigeometria Minkowskin metriikassa (`atg-minkowski`)
-- Pages archive: https://stochastic-philosophy.github.io/atg-minkowski/
-- GitHub repository: https://github.com/stochastic-philosophy/atg-minkowski
-- Current state: https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
-- Decision tree: https://stochastic-philosophy.github.io/atg-minkowski/tree.html
-- LLM index (llms.txt): https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
-- Machine index (JSON): https://stochastic-philosophy.github.io/atg-minkowski/memory/index.json
-- Stats: 52 entries, 0 notebooks, 1126 unique web sources
-- Sources directory: https://stochastic-philosophy.github.io/atg-minkowski/sources.html
-
-## Licensing
-- Software, scripts, and Colab notebooks: MIT License
-- Scientific notes, analyses, and documentation: CC BY 4.0 (Lauri Arvilommi)
+### Aritmeettinen tensorigeometria Minkowskin metriikassa (`atg-minkowski`)
+- Sivusto: https://stochastic-philosophy.github.io/atg-minkowski/
+- Käynnistysmuisti: https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
+- Hakemisto: https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
+- Tilastot: 52 vuoroa, 1160 lähdettä, 0 Colab-työkirjaa
