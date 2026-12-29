@@ -19,4 +19,4 @@
 - Website (EN): https://stochastic-philosophy.github.io/atg-minkowski/en/
 - Käynnistysmuisti: https://stochastic-philosophy.github.io/atg-minkowski/memory/CURRENT_STATE.md
 - Hakemisto: https://stochastic-philosophy.github.io/atg-minkowski/llms.txt
-- Tilastot: 52 vuoroa, 1160 lähdettä, 0 Colab-työkirjaa
+- Tilastot: 57 vuoroa, 1231 lähdettä, 0 Colab-työkirjaa
