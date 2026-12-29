@@ -1,5 +1,11 @@
 # STOCHASTIC PHILOSOPHY — Research Portal
 
+## Sanasto / Glossary
+- Keskustelu (Conversation): Yksi yhtenäinen keskusteluketju.
+- Vuoro (Turn): Käyttäjän kehotteen (Kehote / Prompt) ja kielimallin vastauksen (Vastaus / Response) kokonaisuus.
+- Viesti (Message): Yksittäisen osapuolen tuottama viesti.
+- Metavuoro (Meta turn): Hallinnollinen tai tekninen vuoro (`is_meta: true`).
+
 ## Projektit / Projects
 ### Kvanttigravitaatio — Holonomia ja 4D Regge -lasku / Quantum Gravity — Holonomy and 4D Regge Calculus (`qg-holonomy`)
 - Sivusto (FI): https://stochastic-philosophy.github.io/qg-holonomy/
